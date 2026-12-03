@@ -5,6 +5,8 @@
 - [2026年12月1日（火）｜NVIDIA計算基盤、AWS Quick、Anthropic学習延期、英国AISI、IBM Granite](2026-12-01.md)
 - [2026年12月2日（水）｜OpenAI・AWS提携、Amazon Ergo、Greenlight、EU規制、NVIDIA新モデル](2026-12-02.md)
 
+- [2026年12月4日（金）｜耐量子暗号、Dots、Gemini 4 Live、英国AI調達、MedGemma 2](2026-12-04.md)
+
 ## 原稿の形式
 
 発行日、主要ニュース5件、要約と背景、一次資料の確認状況と出典URLを収録します。
