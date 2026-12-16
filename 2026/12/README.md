@@ -4,12 +4,10 @@
 
 - [2026年12月1日（火）｜NVIDIA計算基盤、AWS Quick、Anthropic学習延期、英国AISI、IBM Granite](2026-12-01.md)
 - [2026年12月2日（水）｜OpenAI・AWS提携、Amazon Ergo、Greenlight、EU規制、NVIDIA新モデル](2026-12-02.md)
-
 - [2026年12月4日（金）｜耐量子暗号、Dots、Gemini 4 Live、英国AI調達、MedGemma 2](2026-12-04.md)
-
 - [2026年12月15日（火）｜AIエージェント攻撃、AIと公共の信頼、OpenAI数学原稿、NISTリスク枠組み、GPT-6.3 Astra](2026-12-15.md)
-
 - [2026年12月16日（水）｜企業AI格差、WhatsApp競争政策、Anthropicエージェント群、Lyria 4、DeepSeek V4.1 Flash](2026-12-16.md)
+- [2026年12月17日（木）｜Gemini Decision 2、Nemotron 3.5 Decision、Skydive、Model Hardware Standard、日本のAI制度改革](2026-12-17.md)
 
 ## 原稿の形式
 
