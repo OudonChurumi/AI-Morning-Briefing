@@ -8,6 +8,7 @@
 - [2026年12月15日（火）｜AIエージェント攻撃、AIと公共の信頼、OpenAI数学原稿、NISTリスク枠組み、GPT-6.3 Astra](2026-12-15.md)
 - [2026年12月16日（水）｜企業AI格差、WhatsApp競争政策、Anthropicエージェント群、Lyria 4、DeepSeek V4.1 Flash](2026-12-16.md)
 - [2026年12月17日（木）｜Gemini Decision 2、Nemotron 3.5 Decision、Skydive、Model Hardware Standard、日本のAI制度改革](2026-12-17.md)
+- [2026年12月18日（金）｜Mistral 5、Claude Conjectures、社内エージェント分析、Google FTC和解案、米4州のAI訴訟](2026-12-18.md)
 
 ## 原稿の形式
 
