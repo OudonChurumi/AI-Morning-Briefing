@@ -10,6 +10,8 @@
 - [2026年12月17日（木）｜Gemini Decision 2、Nemotron 3.5 Decision、Skydive、Model Hardware Standard、日本のAI制度改革](2026-12-17.md)
 - [2026年12月18日（金）｜Mistral 5、Claude Conjectures、社内エージェント分析、Google FTC和解案、米4州のAI訴訟](2026-12-18.md)
 
+- [2026年12月21日（月）｜Anthropic研究制限、FTC逆アクハイヤー指針、GPT-Live-1.2、AI研究の人間監督、Etched推論最適化](2026-12-21.md)
+
 ## 原稿の形式
 
 発行日、主要ニュース5件、要約と背景、一次資料の確認状況と出典URLを収録します。
